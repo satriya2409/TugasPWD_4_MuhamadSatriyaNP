@@ -1,0 +1,47 @@
+/* Background Spotify Style */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: linear-gradient(180deg, #1db954, #121212);
+  min-height: 3000px;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Konten */
+.content {
+  padding: 40px;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+/* Tombol ke atas */
+#toTopBtn {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  z-index: 999;
+  display: none;
+  background-color: #1db954;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 16px 20px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s, transform 0.2s;
+}
+
+#toTopBtn:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
